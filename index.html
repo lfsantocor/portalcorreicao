@@ -40,10 +40,12 @@ main{flex:1;max-width:560px;width:100%;margin:0 auto;padding:24px 16px 36px;}
 .t-termo .ico{width:34px;height:34px;border-radius:11px;background:#FDE7F2;}
 .t-termo .kicker{color:#C42F82;margin-bottom:4px;}
 .t-termo .title{font-size:13.5px;color:#0A2A6E;}
-.t-extra{grid-column:2/3;grid-row:2/5;flex-direction:row;align-items:center;justify-content:flex-start;gap:12px;background:linear-gradient(180deg,#DCEBFA,#CFE2F8);border:1.5px solid #B7D2F2;}
-.t-extra .ico{width:42px;height:42px;background:#fff;flex:none;}
-.t-extra .title{font-size:14.5px;color:#0A2A6E;}
-.t-extra .kicker{color:#1747A6;margin:3px 0 0;letter-spacing:.06em;}
+.t-extra{grid-column:2/3;grid-row:2/5;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:16px;background:radial-gradient(100% 60% at 50% 0%,#EAF3FD 0%,rgba(234,243,253,0) 70%),linear-gradient(180deg,#DCEBFA,#CFE2F8);border:1.5px solid #B7D2F2;padding:18px 14px;}
+.t-extra .ico{width:64px;height:64px;border-radius:20px;background:#fff;flex:none;box-shadow:0 8px 20px rgba(10,42,110,.14);}
+.t-extra .ico svg{width:32px;height:32px;}
+.t-extra .title{font-size:15px;color:#0A2A6E;}
+.t-extra .kicker{color:#1747A6;margin:6px 0 0;letter-spacing:.08em;}
+.t-extra::after{content:"";width:34px;height:4px;border-radius:4px;background:#F36FB1;}
 footer{text-align:center;font-family:'Montserrat',sans-serif;font-weight:600;font-size:11px;letter-spacing:.08em;color:#5B6B88;padding:0 20px calc(env(safe-area-inset-bottom,0px) + 22px);}
 footer b{color:#C42F82;}
 </style>
